@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: e2e-final-1778492723
+  labels:
+    app: e2e-final-1778492723
+    market: usa
+    managed-by: backstage-scaffolder
+spec:
+  selector:
+    app: e2e-final-1778492723
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
+  type: ClusterIP
